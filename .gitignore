@@ -1,0 +1,22 @@
+# UI reference project: never publish with the application.
+/s1/
+
+# Dependencies, build output and local tooling.
+node_modules/
+.next/
+out/
+dist/
+coverage/
+test-results/
+playwright-report/
+.npm-cache/
+*.tsbuildinfo
+*.log
+
+# Local environment and workspace configuration.
+.env*
+/.agents/
+/.codex/
+/.aws/
+.DS_Store
+Thumbs.db
